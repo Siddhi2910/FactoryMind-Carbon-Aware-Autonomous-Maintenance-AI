@@ -1,0 +1,17 @@
+TELEMETRY_RAW = "telemetry.raw"
+TELEMETRY_ANALYZED = "telemetry.analyzed"
+ANOMALY_EVENTS = "anomaly.events"
+DECISION_REQUESTS = "decision.requests"
+DECISION_RESULTS = "decision.results"
+WORKORDERS_CREATED = "workorders.created"
+COMPLIANCE_EVENTS = "compliance.events"
+
+ALL_TOPICS = [
+    TELEMETRY_RAW,
+    TELEMETRY_ANALYZED,
+    ANOMALY_EVENTS,
+    DECISION_REQUESTS,
+    DECISION_RESULTS,
+    WORKORDERS_CREATED,
+    COMPLIANCE_EVENTS,
+]

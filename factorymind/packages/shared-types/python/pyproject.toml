@@ -1,0 +1,26 @@
+[build-system]
+requires = ["hatchling>=1.24.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "factorymind-shared"
+version = "0.1.0"
+description = "Shared types, DB models, and event schemas for FactoryMind."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "pydantic>=2.7.0",
+  "pydantic-settings>=2.2.1",
+  "SQLAlchemy>=2.0.30",
+  "asyncpg>=0.29.0",
+  "psycopg[binary]>=3.1.19",
+  "alembic>=1.13.1",
+  "aiokafka>=0.10.0",
+  "redis>=5.0.4",
+  "orjson>=3.10.3",
+  "python-dateutil>=2.9.0.post0",
+  "httpx>=0.27.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["factorymind_shared"]
